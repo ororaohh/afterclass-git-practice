@@ -1,0 +1,5 @@
+*.csv
+data/
+private.txt
+test.md
+local.env
